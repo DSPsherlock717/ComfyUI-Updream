@@ -7,7 +7,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/TaoLei86/ComfyUI-Updream"
+Repository = "https://github.com/DSPsherlock717/ComfyUI-Updream"
 
 # ComfyUI Registry (https://registry.comfy.org) 发布配置
 [tool.comfy]
