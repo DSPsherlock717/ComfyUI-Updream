@@ -1,0 +1,6 @@
+{
+  "api_key": "sk-在这里填入你的Updream密钥",
+  "project_id": "",
+  "override_builtin": true,
+  "max_credits_guard": 0
+}

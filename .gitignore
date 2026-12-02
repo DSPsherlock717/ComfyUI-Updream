@@ -1,0 +1,14 @@
+# 用户私有配置（含 API 密钥）
+config.json
+
+# 运行时产物
+bin/
+tmp/
+__pycache__/
+*.pyc
+models_cache.json
+credit_rates_calibrated.json
+credit_rates_calibrated.json.tmp
+
+# 开发杂项
+.playwright-mcp/

@@ -1,0 +1,43 @@
+{
+  "schema_version": "updream.credit_rates/v1",
+  "note": "Updream 服务端不下发单价，此表为经验估算值；实测校准记录保存在 credit_rates_calibrated.json（优先级更高）。分辨率键统一小写。",
+  "video_rates_per_second": {
+    "sed2|480p": { "rate": 60, "confidence": "estimated" },
+    "sed2|720p": { "rate": 110, "confidence": "estimated" },
+    "sed2|1080p": { "rate": 150, "confidence": "estimated" },
+    "sed2-fast|480p": { "rate": 45, "confidence": "estimated" },
+    "sed2-fast|720p": { "rate": 80, "confidence": "estimated" },
+    "sed2-mini|480p": { "rate": 30, "confidence": "estimated" },
+    "sed2-mini|720p": { "rate": 55, "confidence": "estimated" },
+    "sed2-5|480p": { "rate": 60, "confidence": "estimated" },
+    "sed2-5|720p": { "rate": 110, "confidence": "estimated" },
+    "sed2-5|1080p": { "rate": 150, "confidence": "estimated" },
+    "sed2-5-flash|480p": { "rate": 40, "confidence": "estimated" },
+    "sed2-5-flash|720p": { "rate": 70, "confidence": "estimated" },
+    "paiwo-v6max|360p": { "rate": 20, "confidence": "verified" },
+    "paiwo-v6max|540p": { "rate": 30, "confidence": "estimated" },
+    "paiwo-v6max|720p": { "rate": 45, "confidence": "estimated" },
+    "paiwo-v6max|1080p": { "rate": 75, "confidence": "estimated" },
+    "kling-v4|720p": { "rate": 80, "confidence": "estimated" },
+    "kling-v4|1080p": { "rate": 120, "confidence": "estimated" },
+    "kling-v4-flash|720p": { "rate": 45, "confidence": "estimated" },
+    "wan-3.0|480p": { "rate": 30, "confidence": "estimated" },
+    "wan-3.0|720p": { "rate": 60, "confidence": "estimated" },
+    "wan-3.0|1080p": { "rate": 100, "confidence": "estimated" },
+    "hailuo-h3|768p": { "rate": 60, "confidence": "estimated" },
+    "hailuo-h3|2k": { "rate": 120, "confidence": "estimated" },
+    "minimax-h3-max|480p": { "rate": 35, "confidence": "estimated" },
+    "minimax-h3-max|768p": { "rate": 60, "confidence": "estimated" },
+    "vidu-q4|540p": { "rate": 35, "confidence": "estimated" },
+    "vidu-q4|720p": { "rate": 60, "confidence": "estimated" },
+    "vidu-q4|1080p": { "rate": 100, "confidence": "estimated" },
+    "vidu-q2-pro|540p": { "rate": 25, "confidence": "estimated" },
+    "vidu-q2-pro|720p": { "rate": 45, "confidence": "estimated" },
+    "vidu-q2-pro|1080p": { "rate": 80, "confidence": "estimated" },
+    "gemini-omni-1.1-flash|360p": { "rate": 25, "confidence": "estimated" },
+    "gemini-omni-1.1-flash|720p": { "rate": 50, "confidence": "estimated" }
+  },
+  "image_rates_per_image": {
+    "cheap-b-2|1k": { "rate": 5, "confidence": "calibrated", "note": "实测 1K 单张 = 5 积分" }
+  }
+}

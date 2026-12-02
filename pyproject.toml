@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-updream"
+description = "Route ComfyUI API nodes (Seedance/Seedream/Hailuo/Kling/Vidu) through the Updream platform with credit estimation, plus native Updream image/video/LLM/audio nodes."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/your-name/ComfyUI-Updream"
+
+# ComfyUI Registry (https://registry.comfy.org) 发布配置
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI-Updream"
+Icon = ""
